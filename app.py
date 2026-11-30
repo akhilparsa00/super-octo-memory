@@ -34,7 +34,7 @@ SCAM_PATTERNS = {
         ]
     },
     "Digital Arrest / Police Threat": {
-        "weight": 55,
+        "weight": 65,
         "patterns": [
             r"\bdigital arrest\b", r"\bpolice case\b",
             r"\barrest warrant\b", r"\bcbi\b",
